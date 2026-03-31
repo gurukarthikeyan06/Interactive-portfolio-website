@@ -1,0 +1,11 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.project {
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: scale(1.05);
+}

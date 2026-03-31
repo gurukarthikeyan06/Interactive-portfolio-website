@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Guru Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-900 text-white">
+
+<!-- Navbar -->
+<nav class="flex justify-between p-5 bg-gray-800 fixed w-full top-0 z-50">
+  <h1 class="text-xl font-bold">Guru.dev</h1>
+  <ul class="flex gap-6">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="h-screen flex flex-col justify-center items-center text-center">
+  <img src="assets/profile.jpg" class="w-40 rounded-full mb-4">
+
+  <h1 class="text-4xl font-bold">Hi, I'm Guru</h1>
+  <h2 class="text-xl mt-2">
+    <span id="typing"></span>
+  </h2>
+
+  <button class="mt-5 px-6 py-2 bg-blue-500 rounded hover:bg-blue-700">
+    Hire Me
+  </button>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="p-10">
+  <h2 class="text-3xl mb-6">Projects</h2>
+
+  <div class="flex gap-4 mb-6">
+    <button onclick="filterProjects('all')">All</button>
+    <button onclick="filterProjects('web')">Web</button>
+    <button onclick="filterProjects('app')">App</button>
+  </div>
+
+  <div id="projectList" class="grid md:grid-cols-3 gap-6">
+
+    <div class="project web bg-gray-800 p-4 rounded">
+      <img src="assets/project1.png">
+      <h3>Business Website</h3>
+    </div>
+
+    <div class="project app bg-gray-800 p-4 rounded">
+      <img src="assets/project2.png">
+      <h3>Mobile App UI</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="p-10">
+  <h2 class="text-3xl mb-6">Skills</h2>
+
+  <div>
+    <p>HTML</p>
+    <div class="w-full bg-gray-700">
+      <div class="bg-blue-500 p-1" style="width:90%"></div>
+    </div>
+  </div>
+
+  <div class="mt-4">
+    <p>JavaScript</p>
+    <div class="w-full bg-gray-700">
+      <div class="bg-green-500 p-1" style="width:80%"></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact" class="p-10">
+  <h2 class="text-3xl mb-6">Contact</h2>
+
+  <form class="flex flex-col gap-4">
+    <input type="text" placeholder="Name" class="p-2 text-black">
+    <input type="email" placeholder="Email" class="p-2 text-black">
+    <textarea placeholder="Message" class="p-2 text-black"></textarea>
+    <button class="bg-blue-500 p-2">Send</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
