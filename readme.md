@@ -42,15 +42,6 @@ To design and develop a **modern, responsive, and interactive portfolio website*
 
 ---
 
-## 📁 Project Structure
-
-```
-portfolio/
-│── index.html
-│── style.css
-│── script.js
----
-
 ## 📌 Future Enhancements
 
 * 🌐 Backend integration for contact form
